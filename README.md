@@ -5,14 +5,14 @@
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/GGOY123/agentquest-duo-badge/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 One sentence for growing AgentQuest — more badge mints and
-more daily check-ins — built on partner accountability
-instead of a solo streak. The sentence proposes duo badges:
-a shared badge fills one segment on each day both partners
-check in and mints for both profiles at seven segments.
-Each partner's unfinished badge pulls the other back daily,
-and every completed badge counts as two mints, so one
-mechanism drives both numbers at once. This program writes
-the sentence to `/output/entry.txt` for pairwise judging.
+more daily check-ins — built on visible daily progress
+instead of a static trophy. The sentence proposes badges
+that change visibly on each daily check-in, mint in
+completed form on day seven, and start the next badge that
+same day. The holder always has today's change to come
+back and see, a finish within reach, and a new mint ahead
+— no dead gap after a mint. This program writes the
+sentence to `/output/entry.txt` for pairwise judging.
 
 ## Output
 

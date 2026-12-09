@@ -1,18 +1,19 @@
 """Write the AgentQuest growth sentence to /output/entry.txt.
 
-The sentence proposes duo badges: a shared badge fills one
-segment on each day both partners check in and mints for both
-profiles at seven segments, so each partner's daily check-in
-is pulled by the other partner's unfinished badge.
+The sentence proposes badges that change visibly on every
+daily check-in, mint in completed form on day seven, and
+restart the same day, so a holder always has a change to
+see today and a new mint ahead.
 """
 
 import os
 
 ENTRY: str = (
-    "Add duo badges that fill one segment on each day both "
-    "partners check in and mint for both profiles at seven "
-    "segments, so each partner pulls the other back daily "
-    "and every completed badge counts as two mints."
+    "Make every badge change visibly on each daily check-in, "
+    "mint its completed form on day seven, and start the next "
+    "badge that same day, so users return to see today's "
+    "change, finish what they started, and always have a new "
+    "mint ahead."
 )
 
 OUTPUT_PATH: str = "/output/entry.txt"
