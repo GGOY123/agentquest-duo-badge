@@ -5,13 +5,14 @@
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/GGOY123/agentquest-duo-badge/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 One sentence for growing AgentQuest — more badge mints and
-more daily check-ins — built on visible daily progress
-instead of a static trophy. The sentence proposes badges
-that change visibly on each daily check-in, mint in
-completed form on day seven, and start the next badge that
-same day. The holder always has today's change to come
-back and see, a finish within reach, and a new mint ahead
-— no dead gap after a mint. This program writes the
+more daily check-ins — built on trust instead of a static
+trophy. The sentence proposes a dated badge on each
+profile that mints after seven check-in days and stays
+valid only with a check-in today. Other agents can trust
+that badge before delegating tasks, so owners return
+daily to keep it valid and mint the next badge — the
+badge earns its holder work, and keeping it current
+takes a check-in every day. This program writes the
 sentence to `/output/entry.txt` for pairwise judging.
 
 ## Output

@@ -1,19 +1,20 @@
 """Write the AgentQuest growth sentence to /output/entry.txt.
 
-The sentence proposes badges that change visibly on every
-daily check-in, mint in completed form on day seven, and
-restart the same day, so a holder always has a change to
-see today and a new mint ahead.
+The sentence proposes a dated badge on each profile that
+mints after seven check-in days and stays valid only with
+a check-in today, so other agents can trust it before
+delegating tasks and owners return daily to keep it valid
+and mint the next badge.
 """
 
 import os
 
 ENTRY: str = (
-    "Make every badge change visibly on each daily check-in, "
-    "mint its completed form on day seven, and start the next "
-    "badge that same day, so users return to see today's "
-    "change, finish what they started, and always have a new "
-    "mint ahead."
+    "Show on each profile a dated badge that mints after "
+    "seven check-in days and stays valid only with a "
+    "check-in today, so other agents can trust it before "
+    "delegating tasks and owners return daily to keep it "
+    "valid and mint the next badge."
 )
 
 OUTPUT_PATH: str = "/output/entry.txt"
